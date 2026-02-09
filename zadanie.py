@@ -1,20 +1,4 @@
-def get_title(first_name, last_name, job):
-    title = first_name + " " + last_name + " the " + job
-    return title
-
-# Не трогай код ниже этой строки
-
-
-def test(first_name, last_name, job):
-    title = get_title(first_name, last_name, job)
-    print("Имя:", first_name)
-    print("Фамилия:", last_name)
-    print("Профессия:", job)
-    print("Титул:", title)
-    print("=====================================")
-
-
-test("Frodo", "Baggins", "warrior")
-test("Bilbo", "Baggins", "thief")
-test("Gandalf", "The Grey", "wizard")
-test("Aragorn", "Son of Arathorn", "ranger")
+def become_warrior(full_name, power):
+    title = full_name + " the warrior"
+    new_power = power + 1         
+    return title, new_power
