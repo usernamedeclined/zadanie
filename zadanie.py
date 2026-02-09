@@ -1,20 +1,25 @@
-def get_title(first_name, last_name, job):
-    title = first_name + " " + last_name + " the " + job
-    return title
+def curse(weapon_damage):
+    lesser_cursed = weapon_damage * 0.5
+    greater_cursed = weapon_damage * 0.25
+    return lesser_cursed, greater_cursed
 
-# Не трогай код ниже этой строки
+
+# Не изменяй код ниже этой строки
 
 
-def test(first_name, last_name, job):
-    title = get_title(first_name, last_name, job)
-    print("Имя:", first_name)
-    print("Фамилия:", last_name)
-    print("Профессия:", job)
-    print("Титул:", title)
+def test(weapon_damage):
+    print("Базовый урон оружия:", float(weapon_damage))
+    print("Накладываем проклятие...")
+    lesser_cursed, greater_cursed = curse(weapon_damage)
+    print("С малым проклятием урон:", float(lesser_cursed), "ед.")
+    print("С большим проклятием урон:", float(greater_cursed), "ед.")
     print("=====================================")
 
 
-test("Frodo", "Baggins", "warrior")
-test("Bilbo", "Baggins", "thief")
-test("Gandalf", "The Grey", "wizard")
-test("Aragorn", "Son of Arathorn", "ranger")
+def main():
+    test(100)
+    test(500)
+    test(1000)
+
+
+main()
